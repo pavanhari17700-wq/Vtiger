@@ -1,0 +1,110 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>6/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Apr 28 20:20:21 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>116 seconds (116026 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='organizationModule.CreateOrgWithPhoneNumber.CreateOrgWithPhoneNumberTest()'><b>CreateOrgWithPhoneNumberTest</b><br>Test class: organizationModule.CreateOrgWithPhoneNumber<br>Test method: Create Org With Phone no<br>Parameters: {TC_DESC=Create Org With Phone no, TC_ID=TC_03, PHNO=2783383839, SNO=3.0, ORG_NAME=Byy}</td>
+<td></td>
+<td>14</td>
+<td>organizationModule.CreateOrgWithPhoneNumber@3cd3e762</td></tr>
+<tr>
+<td title='contactModule.CreateContactWithSupportDates.CreateContactWithSupportDatesTest()'><b>CreateContactWithSupportDatesTest</b><br>Test class: contactModule.CreateContactWithSupportDates<br>Test method: Create a Contact With Support Dates<br>Parameters: {CONTACT_NAME=Sahoo, STATUS=, TC_ID=TC_03, ORG_NAME=Nebula, SUPPORT_END _DATE=5/1/26, SUPPORT_START_DATE=4/28/26, TC_DESC=Create a Contact With Support Dates, SLNO=3.0}</td>
+<td></td>
+<td>22</td>
+<td>contactModule.CreateContactWithSupportDates@4116aac9</td></tr>
+<tr>
+<td title='contactModule.CreateContactTest.createTest()'><b>createTest</b><br>Test class: contactModule.CreateContactTest<br>Test method: Create Contact<br>Parameters: {CONTACT_NAME=Tom, STATUS=, TC_DESC=Create Contact, TC_ID=TC_01, SLNO=1.0}</td>
+<td></td>
+<td>13</td>
+<td>contactModule.CreateContactTest@1fa121e2</td></tr>
+<tr>
+<td title='organizationModule.CreateOrgWithIndustryAndType.CreateOrgWithIndustryAndTypeTest()'><b>CreateOrgWithIndustryAndTypeTest</b><br>Test class: organizationModule.CreateOrgWithIndustryAndType<br>Test method: Create Org With Industry and Type<br>Parameters: {=, TC_ID=TC_02, INDUSTRY=Construction, SNO=2.0, ORG_NAME=Hello, TC_DESC=Create Org With Industry and Type, TYPE=Competitor}</td>
+<td></td>
+<td>14</td>
+<td>organizationModule.CreateOrgWithIndustryAndType@3b0090a4</td></tr>
+<tr>
+<td title='contactModule.CreateContactWithOrganization.CreateContactWithOrganizationTest()'><b>CreateContactWithOrganizationTest</b><br>Test class: contactModule.CreateContactWithOrganization<br>Test method: Create a Contact With Organization<br>Parameters: {CONTACT_NAME=Ram, STATUS=, TC_DESC=Create a Contact With Organization, TC_ID=TC_03, SLNO=2.0, ORG_NAME=tagg}</td>
+<td></td>
+<td>24</td>
+<td>contactModule.CreateContactWithOrganization@7eac9008</td></tr>
+<tr>
+<td title='organizationModule.CreateOrgTest.CreateTest()'><b>CreateTest</b><br>Test class: organizationModule.CreateOrgTest<br>Test method: Create Org<br>Parameters: {=, TC_DESC=Create Org, TC_ID=TC_01, SNO=1.0, ORG_NAME=Marvel}</td>
+<td></td>
+<td>14</td>
+<td>organizationModule.CreateOrgTest@5bda8e08</td></tr>
+</table><p>
+</body>
+</html>
